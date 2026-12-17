@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #191916;
+  background: #fffff8;
+  font:
+    21px/1.46 Palatino,
+    'Palatino Linotype',
+    Georgia,
+    serif;
+}
+main {
+  width: min(600px, 90%);
+  margin: auto;
+  padding: clamp(40px, 7vh, 100px) 0;
+}
+h1,
+h2 {
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0 0 18px;
+}
+h1 {
+  font-size: clamp(37px, 6vw, 50px);
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 1.6em;
+  margin-top: 2em;
+}
+h2,
+.try {
+  font-style: italic;
+}
+p {
+  margin: 16px 0;
+}
+canvas {
+  display: block;
+  width: 100%;
+}
+#map {
+  cursor: grab;
+  touch-action: none;
+}
+#map:active {
+  cursor: grabbing;
+}
+figure {
+  margin: 22px auto;
+}
+@media (min-width: 840px) {
+  #lab {
+    margin-inline: -75px;
+  }
+}
+@media (max-width: 839px) {
+  #lab {
+    margin-inline: -4vw;
+  }
+}
+aside,
+output,
+nav,
+footer {
+  font:
+    16px/1.5 'Segoe UI',
+    Arial,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+aside {
+  text-align: center;
+  color: #474d50;
+  margin: 6px 0 14px;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+label {
+  flex: 1;
+  min-width: 135px;
+}
+output {
+  float: right;
+  color: #2e6182;
+}
+input {
+  display: block;
+  width: 100%;
+  margin: 4px 0;
+  cursor: pointer;
+  accent-color: #346a91;
+  height: 26px;
+}
+button {
+  cursor: pointer;
+  border: 0;
+  border-bottom: 1px dotted;
+  background: none;
+  padding: 5px 0;
+  font: inherit;
+}
+button,
+summary,
+a {
+  color: #275d83;
+}
+button:hover,
+[aria-pressed='true'] {
+  color: #a23b28;
+}
+details {
+  margin: 20px 0;
+  font-size: 0.92em;
+}
+summary {
+  cursor: pointer;
+}
+footer {
+  margin-top: 60px;
+  color: #555;
+}
+#run {
+  width: 112px;
+}
+#notes label {
+  display: block;
+  margin: 12px 0;
+}
+textarea {
+  display: block;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  padding: 7px;
+  background: transparent;
+  border: 1px solid #aba991;
+}
+#trials {
+  font: 15px/1.6 monospace;
+}
+@media (max-width: 580px) {
+  body {
+    font-size: 18px;
+  }
+  nav,
+  aside,
+  output,
+  footer {
+    font-size: 14px;
+  }
+  nav {
+    gap: 12px;
+  }
+  label {
+    min-width: 40%;
+  }
+  #run {
+    order: 3;
+  }
+  nav label:only-of-type {
+    min-width: 95%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
